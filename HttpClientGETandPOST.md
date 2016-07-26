@@ -1,4 +1,4 @@
-[MobileMultiDownLoad](https://github.com/xiaojiang735962/MobileMultiDownLoad.wiki.git)Welcome to the HttpClientGETandPOST wiki!
+Welcome to the HttpClientGETandPOST wiki!
 ###This is HttpClient Framework GET and POST request
 * May be you can reference it
 * This example is very easy
@@ -23,4 +23,4 @@
 	        msg.obj = text;
 	        handler.sendMessage(msg);
         }
-###MobileMultiDownload
+###[MobileMultiDownLoad](https://github.com/xiaojiang735962/MobileMultiDownLoad.wiki.git)
