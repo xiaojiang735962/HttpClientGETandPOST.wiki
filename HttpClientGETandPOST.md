@@ -23,3 +23,4 @@ Welcome to the HttpClientGETandPOST wiki!
 	        msg.obj = text;
 	        handler.sendMessage(msg);
         }
+###MobileMultiDownload
